@@ -54,32 +54,6 @@ const response = await fetch(apiUrl);
 const data = await response.json();
 displayResults(data);
 
-🚀 Getting Started
+## Local setup
 
-This is a static site — no build step or server required.
-
-1. Clone or download the repository.
-2. Get a free API key from Spoonacular.
-3. Open script.js and replace the API_KEY value with your own key:
-js
-   const API_KEY = "YOUR_SPOONACULAR_API_KEY";
-4. Open index.html directly in your browser, or serve the folder with a simple local server (recommended, to avoid any CORS/file:// quirks):
-bash
-   # Python 3
-   python -m http.server 8000
-5. Visit http://localhost:8000 and start searching for recipes!
-
-⚠️ Security note: The current code has the Spoonacular API key hardcoded directly in script.js. For any public or production deployment, move the key to a backend proxy or environment variable instead of committing it to the repo, since anyone viewing the page source can see it.
-
-🔮 Future Enhancements
-
-🎙️ Voice search for ingredients (Web Speech API)
-🥫 Real-time pantry/inventory tracking
-🛒 Integration with grocery delivery apps for missing ingredients
-🌐 Multilingual and regional recipe support
-🧠 Deep learning–based taste-profile personalization
-🔐 A lightweight backend (Node.js + Express) to proxy API requests and hide the API key
-
-📚 References
-
-Key references include Ricci, Rokach & Shapira's Recommender Systems Handbook, Trattner & Elsweiler's work on food recommender systems, and the official Spoonacular API documentation.
+Open the original recipes page in the nested project folder to browse the curated Indian collection. Online search is disabled in this static build. Keep API credentials out of the browser and the repository.

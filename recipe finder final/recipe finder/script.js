@@ -1,4 +1,5 @@
-const API_KEY = "6c5a25a60ec7455a9dfa4f5f1d653f06"; // Replace with your actual Spoonacular API key
+const API_KEY = ""; // Do not commit provider credentials.
+
 
 // Allow pressing "Enter" to trigger recipe search
 document.getElementById("ingredientInput").addEventListener("keypress", function(event) {
@@ -11,6 +12,15 @@ async function findRecipes() {
     const input = document.getElementById("ingredientInput").value;
     if (!input) {
         alert("Please enter at least one ingredient.");
+        return;
+    }
+
+    if (!API_KEY) {
+        const link = document.createElement("a");
+        link.href = "recipes.html";
+        link.textContent = "Online search is unavailable. Browse Indian recipes instead.";
+        link.style.color = "white";
+        document.getElementById("recipeResults").replaceChildren(link);
         return;
     }
 
