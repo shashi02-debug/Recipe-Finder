@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipe Finder · Cook from your pantry</title>
+  <meta name="description" content="Find recipes using ingredients you have, save favourites, plan your week and build a shopping list.">
+  <link rel="icon" type="image/svg+xml" href="assets/tomato.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/icons.js"></script>
+  <script defer src="assets/recipes.js"></script>
+  <script defer src="assets/core.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a href="#content" class="skip">Skip to recipes</a>
+  <header><div class="wrap bar">
+    <a class="brand" href="#discover"><img src="assets/tomato.svg" width="42" height="42" alt="">Recipe Finder</a>
+    <nav id="nav" aria-label="Main"></nav>
+    <div id="utilities"></div>
+  </div></header>
+  <main id="content" class="wrap" tabindex="-1">
+    <noscript>Turn on JavaScript to search the recipe collection.</noscript>
+  </main>
+  <footer class="wrap">
+    <span>Recipe Finder &nbsp;·&nbsp; Manas Ram, Bhanu Teja &amp; Shashikiran</span>
+    <div><a href="#about">About</a><a href="#notes">Kitchen notes</a><a href="#contact">Contact</a><button data-action="settings">Preferences</button></div>
+  </footer>
+  <dialog id="dialog" aria-labelledby="modal-title"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
