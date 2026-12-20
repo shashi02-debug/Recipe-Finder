@@ -1,6 +1,6 @@
 # Recipe Finder
 
-[![Recipe Finder tests](https://github.com/shashi02-debug/Recipe-Finder/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shashi02-debug/Recipe-Finder/actions/workflows/ci.yml)
+[Download the pantry planner](https://github.com/shashi02-debug/Recipe-Finder/archive/refs/heads/feature/pantry-planner.zip) · [View automated tests](https://github.com/shashi02-debug/Recipe-Finder/actions/workflows/ci.yml)
 
 Find dinner ideas from the ingredients you have. Save a recipe, scale it for the table, and turn a weekly meal plan into one shopping list.
 
@@ -13,7 +13,7 @@ Find dinner ideas from the ingredients you have. Save a recipe, scale it for the
 
 ## Try it in a minute
 
-1. [Download the project](https://github.com/shashi02-debug/Recipe-Finder/archive/refs/heads/main.zip), extract it, and open the **index.html** file in the top folder. All 16 built-in recipes, fonts and illustrations work offline.
+1. Download the pantry planner ZIP above or choose **Code → Download ZIP** on this branch. Extract it and open **index.html** in the top folder. All 16 built-in recipes, fonts and illustrations work offline.
 2. Enter `tomatoes, garlic, pasta, basil, olive oil` and press Enter. **Tomato Basil Spaghetti** rises to the top with all five ingredients on hand.
 3. Open the dish, change it to four servings, and choose **Plan meal**. Add **Paneer Butter Masala** to a different meal.
 4. Open **Shopping list**. Tomato and garlic are already in the pantry, so both are omitted. Check off items or download the list as a text file.
